@@ -97,7 +97,8 @@ const sidebars = {
         "tutorials/litellm_gemini_cli",
         "tutorials/litellm_qwen_code_cli",
         "tutorials/openai_codex",
-        "tutorials/openweb_ui"
+        "tutorials/openweb_ui",
+        "tutorials/provider_gemini_cli"
       ]
     },
 
@@ -621,7 +622,7 @@ const sidebars = {
         "providers/heroku",
         "providers/oci",
         "providers/datarobot",
-        "providers/ovhcloud",  
+        "providers/ovhcloud",
         "providers/wandb_inference",
         "providers/cometapi",
       ],
@@ -730,6 +731,7 @@ const sidebars = {
         "tutorials/elasticsearch_logging",
         "tutorials/gemini_realtime_with_audio",
         "tutorials/claude_responses_api",
+        "tutorials/provider_gemini_cli",
         {
           type: "category",
           label: "LiteLLM Python SDK Tutorials",
