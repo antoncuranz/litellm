@@ -383,6 +383,11 @@ def test_get_supported_openai_params_claude_model():
     assert "thinking" not in supported_params_claude35
     assert "reasoning_effort" not in supported_params_claude35
     
+    # Test Claude 4.5 model supports thinking and reasoning_effort parameters
+    supported_params_claude45 = config.get_supported_openai_params("claude-sonnet-4.5")
+    assert "thinking" in supported_params_claude45
+    assert "reasoning_effort" in supported_params_claude45
+    
     # Test non-Claude model doesn't include thinking parameters but may include reasoning_effort
     supported_params_gpt = config.get_supported_openai_params("gpt-4o")
     assert "thinking" not in supported_params_gpt
