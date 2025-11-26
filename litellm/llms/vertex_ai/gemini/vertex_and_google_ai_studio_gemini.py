@@ -1087,12 +1087,10 @@ class VertexGeminiConfig(VertexAIBaseConfig, BaseConfig):
         thinking_blocks: List[ChatCompletionThinkingBlock] = []
         for part in parts:
             if "thoughtSignature" in part:
-                part_copy = part.copy()
-                part_copy.pop("thoughtSignature")
                 thinking_blocks.append(
                     ChatCompletionThinkingBlock(
                         type="thinking",
-                        thinking=json.dumps(part_copy),
+                        thinking=part.get("text", "") if part.get("thought") is True else "",
                         signature=part["thoughtSignature"],
                     )
                 )
